@@ -2,104 +2,217 @@
 title: "AI-chatbot trainen op je salon-data: 4 manieren"
 slug: ai-chatbot-trainen-salon-data-4-manieren
 date: "2026-07-22"
-excerpt: "Een chatbot is zo goed als de informatie erin. Vier manieren om je salon-data te laden, met per route eerlijk wat het kost aan werk en onderhoud."
+excerpt: "Een chatbot weet alleen wat jij erin stopt. Vier manieren om je salon-data te laden, met per manier het werk, het onderhoud en een test van 20 vragen."
 image: "/images/blog/ai-chatbot-trainen-salon-data-4-manieren.jpg"
 authorSlug: "tim-van-der-lee"
 tags: ["Chatbot", "Automatisering"]
 cluster: "chatbot"
+updated: "2026-12-04"
 ---
 
-Een nieuwe medewerker inwerken doe je niet door haar een sleutel te geven en te zeggen dat ze het wel ziet. Je loopt de behandelingen met haar door, je vertelt wat een refill kost en hoe lang een balayage duurt, je legt uit wat er gebeurt als iemand twee uur van tevoren afzegt. Pas daarna zet je haar aan de balie. Iedereen snapt dat, want een medewerker die aan de balie staat te gokken kost je klanten.
+Een nieuwe medewerker zet je niet op dag één aan de balie met de woorden dat ze het wel ziet. Je loopt eerst je behandelingen met haar door. Je vertelt wat een wimperrefill kost en hoe lang een gelset duurt, en je legt uit wat er gebeurt als iemand 2 uur van tevoren afzegt. Pas na die inwerkweek staat ze er alleen, want een medewerker die aan de balie gokt kost je klanten.
 
-Bij een chatbot slaan salons die inwerkweek massaal over. De widget staat binnen een dag op de site, hij ziet er prachtig uit, en de eerste bezoeker die vraagt wat gelnagels kosten krijgt een antwoord dat de bot ter plekke heeft verzonnen. Niet omdat de techniek slecht is, maar omdat niemand hem heeft verteld hoe het bij jou gaat. Een [ai chatbot voor salons](https://www.salonsmart.nl/chatbot) is precies zo slim als de informatie die je erin stopt, en er zijn vier manieren om die informatie erin te krijgen.
+Bij een chatbot slaan veel salons die inwerkweek over. De widget staat binnen een dag op de site, hij ziet er netjes uit, en de eerste bezoeker die vraagt wat gelnagels kosten krijgt een bedrag dat de bot ter plekke heeft bedacht. Niemand heeft hem verteld hoe het bij jou gaat. Een [ai chatbot voor salons](https://www.salonsmart.nl/chatbot) weet precies zoveel als jij erin stopt, en er zijn 4 manieren om je salon-data erin te krijgen: je eigen vragen en antwoorden, je website, je behandellijst en een koppeling met je agenda.
 
 **In het kort:**
 
-- Er zijn vier praktische routes om een chatbot met je eigen salon-informatie te voeden: FAQ-import, website-scraping, upload van je behandel- en prijslijst, en een live koppeling via API.
-- Ze verschillen niet in slimheid maar in twee dingen die er voor jou toe doen: hoeveel werk het eenmalig kost, en hoe snel het verouderd raakt zodra jij je prijzen aanpast.
-- De meeste salons hebben genoeg aan de eerste drie samen. De vierde is alleen de moeite als je agenda realtime mee moet praten.
-- De grootste fout is niet de verkeerde methode kiezen, maar er per onderwerp niet één als hoofdbron aanwijzen. Twee bronnen die elkaar tegenspreken zijn erger dan één bron die krap is.
+- Er zijn 4 routes om een chatbot, of AI-assistent zoals sommige pakketten het noemen, met je salon-data te voeden: vragen en antwoorden importeren, je website laten uitlezen, je behandellijst als bestand uploaden en een live koppeling met je agenda.
+- Ze verschillen in 2 dingen: hoeveel uur het je eenmalig kost en hoe snel de informatie veroudert als jij iets aanpast.
+- Voor de meeste salons zijn manier 1, 2 en 3 samen genoeg, met 1 dag werk verspreid over een week. Manier 4 loont pas als je agenda per uur mee moet praten.
+- Wijs per onderwerp 1 hoofdbron aan. Twee bronnen die elkaar tegenspreken zijn erger dan 1 bron die krap is.
+- Test de bot met 20 echte klantvragen voordat hij live gaat, en houd hem daarna bij met 15 minuten per kwartaal.
 
-## Waarom dit de stap is die iedereen overslaat
+## Waarom een chatbot zonder salon-data gokt
 
-Vraag tien salonhouders wat er misging met hun chatbot en negen zeggen iets in de trant van: hij gaf verkeerde antwoorden. Dat klinkt als een technisch probleem, maar dat is het bijna nooit. Het is een voedingsprobleem. Een taalmodel dat niets weet over jouw salon vult de gaten met wat statistisch het meest waarschijnlijke antwoord is, en dat is het gemiddelde van heel Nederland. Voor jouw prijzen, jouw behandelduur en jouw annuleringsbeleid is dat gemiddelde vrijwel altijd fout.
+Een taalmodel dat niets over jouw salon weet, vult de gaten met het meest waarschijnlijke antwoord. Voor jouw prijzen, behandelduur en afzegregels klopt dat gemiddelde bijna nooit.
 
-Waarom dat meer kost dan alleen een verkeerd antwoord: de bot is om elf uur 's avonds de enige medewerker die je in dienst hebt. Zegt hij dat een refill veertig euro kost terwijl jij vijfenvijftig rekent, dan heb je geen gemiste boeking. Je hebt een klant die over drie weken met een verwachting op je stoel gaat zitten die jij moet afbreken. Dat gesprek kost je meer dan de boeking waard was. Een [chatbot voor salons](https://www.salonsmart.nl/chatbot) die niets weet is dus niet neutraal, hij is duurder dan geen bot.
+### Wat een verzonnen antwoord je kost
 
-De vier methodes hieronder staan bewust op volgorde van moeite. Begin bovenaan, ga pas naar beneden als de vorige niet genoeg is.
+Om 11 uur 's avonds is de bot je enige medewerker.
 
-## Manier 1: FAQ-import, de tien vragen die je toch al beantwoordt
+Rekenvoorbeeld: je bot noemt voor een wimperrefill €40, terwijl jij €55 rekent. Stel dat 6 klanten per maand op dat bedrag boeken. Dan heb je 6 gesprekken aan de stoel waarin jij €15 per klant moet uitleggen of laten zitten. Laat je het zitten, dan kost dat €90 per maand. Een bot die niets weet is dus niet neutraal: hij is duurder dan geen bot.
 
-Dit is de snelste route en voor de meeste salons meteen de belangrijkste. Je schrijft de tien tot vijftien vragen op die je elke week krijgt, met daaronder het antwoord zoals jij het aan de telefoon zou geven, en je laadt dat als vraag-antwoordparen in de bot. Wat kost een pedicure, doen jullie Russian volume, hoe lang zit ik voor een balayage, kan ik pinnen, waar parkeer ik, wat als ik moet afzeggen.
+### Wat een goed gevoede bot wel doet
 
-Waarom dit als eerste moet: dit is de enige bron waarin jij de formulering bepaalt. Bij alle andere methodes leidt de bot een antwoord af uit materiaal dat voor iets anders geschreven is. Bij een FAQ-import geef je hem letterlijk de zin die je wilt horen, in jouw toon, met de nuance erin die jij belangrijk vindt. Wij rekenen niets als je tot 24 uur van tevoren afzegt is een ander antwoord dan ons annuleringsbeleid staat in de voorwaarden, en alleen de eerste levert een boeking op.
+Denk aan een bezoeker die op zondagavond vraagt: "Kan ik donderdag na 6 uur een gelset laten zetten, en wat kost dat?" Een gevoede bot noemt jouw prijs, weet dat een gelset 75 minuten duurt en zet de klant door naar je online agenda. Een ongevoede bot blijft vaag, en de klant boekt elders. Hoe je die avondvragen opvangt via WhatsApp lees je in [WhatsApp-chatbot voor avondaanvragen](https://www.salonsmart.nl/blog/whatsapp-chatbot-salon-avondaanvragen-opvangen).
 
-De valkuil is de omvang. Salons die aan een FAQ beginnen willen vaak meteen zestig vragen dekken, raken halverwege de fut kwijt en leveren een halve lijst op. Doe het omgekeerd: kijk twee weken terug in je WhatsApp en je Instagram-DM's, tel welke vragen echt terugkomen, en beperk je tot die. Vijftien goede antwoorden dekken in de praktijk het grootste deel van je berichtenverkeer. De rest voeg je toe zodra je merkt dat de bot erop vastloopt. Twijfel je nog of je überhaupt een bot nodig hebt, of dat [een FAQ-pagina in jouw geval al genoeg is](https://www.salonsmart.nl/blog/chatbot-of-faq-pagina-beauty-salon), dan is dat een eerlijke vraag om eerst te beantwoorden.
+## Voor je begint: zet je bronnen op een rij
 
-Werk: twee tot drie uur, eenmalig. Veroudert: langzaam, behalve de prijzen die erin staan.
+Neem 30 minuten en schrijf op waar je salon-informatie nu staat. Meestal zijn dat 5 plekken:
 
-## Manier 2: website-scraping, je eigen site als kennisbron
+- Je online agenda of boekingssoftware, met de behandelingen en hun duur.
+- Je website, met de behandelpagina's en misschien een tarievenpagina.
+- Je WhatsApp en je Instagram-berichten, waar de echte vragen van klanten staan.
+- Je voorwaarden of je annuleringsregels, vaak in een pdf of in je hoofd.
+- Je eigen kennis: wat je aan de telefoon zegt als iemand twijfelt.
 
-Bij deze route wijs je de bot naar je eigen website en laat je hem de pagina's uitlezen: je behandelpagina's, je over-ons, je tarievenpagina, je voorwaarden. De meeste moderne chatbot-platforms doen dit met een knop, en binnen een paar minuten heeft de bot iets om uit te putten. Dat voelt als gratis werk, en gedeeltelijk is het dat ook.
+Zet achter elke plek wanneer je hem voor het laatst bijwerkte: een site die 18 maanden niet is aangeraakt, is geen bron maar een risico.
 
-Alleen zit hier een addertje dat zelden op de verkoopsheet staat: je bot wordt exact zo scherp als je website. Staat er op je behandelpagina prijs op aanvraag, dan antwoordt de bot prijs op aanvraag. Staat er een tarief uit 2024, dan verkoopt de bot dat tarief. Staat er nergens hoe lang een behandeling duurt, dan gokt hij. Voor veel salons is de scraping-stap daarom vooral een pijnlijke spiegel: je ontdekt binnen tien minuten welke vragen je site eigenlijk nooit beantwoordde.
+## Manier 1: je eigen vragen en antwoorden importeren
 
-Dat is precies waarom ik deze route toch aanraad, ook als je site niet perfect is. Wat je op je site oplost, lost je bot mee op, en het lost het ook op voor de bezoeker die niet chat maar gewoon leest. Eén keer je tarievenpagina opruimen verbetert je [website chatbot voor salons](https://www.salonsmart.nl/chatbot), je vindbaarheid en je conversie tegelijk. Weinig andere klussen doen alle drie.
+Dit is de snelste route en voor de meeste salons meteen de belangrijkste. Je schrijft de 10 tot 15 vragen op die je elke week krijgt, met het antwoord zoals jij het aan de telefoon zou geven, en je laadt die vraag-antwoordparen in de bot.
 
-Werk: tien minuten instellen, plus de uren die je in je site steekt. Veroudert: vanzelf mee, mits je platform periodiek opnieuw indexeert. Controleer dat expliciet, want een eenmalige scrape die nooit ververst is een tijdbom onder je prijzen.
+Waarom deze als eerste: het is de enige bron waarin jij de woorden kiest, in jouw toon.
 
-![Handgeschreven lijst met veelgestelde salonvragen en prijzen, open op een walnoten keukentafel bij lamplicht, met een balpen in de vouw en een dampende mok thee ernaast](/images/blog/ai-chatbot-trainen-salon-data-4-manieren-2.jpg)
+### Zo kies je de vragen
 
-## Manier 3: je behandel- en prijslijst als gestructureerd bestand
+Kijk 2 weken terug in je WhatsApp en je Instagram-DM's en tel welke vragen terugkomen. Neem als voorbeeld de vragen die in een nagelstudio steeds terugkomen:
 
-Dit is de manier die het meeste rendement geeft en die het minst vaak wordt gedaan. In plaats van de bot een lap tekst te laten interpreteren, geef je hem een tabel: behandeling, duur, prijs, eventuele voorwaarde. Een simpel Excel-bestand of CSV is genoeg. Elke rij is één behandeling, elke kolom is één ding dat een klant kan vragen.
+1. Wat kost een nieuwe set gel, en wat een opvulbeurt?
+2. Hoe lang duurt een gellak op handen en voeten samen?
+3. Heb je zaterdag nog plek?
+4. Kan ik met pin of met een tikkie betalen?
+5. Wat gebeurt er als ik moet afzeggen?
+6. Waar kan ik parkeren?
+7. Doen jullie ook nail art, en kost dat extra?
 
-Waarom dit beter werkt dan dezelfde informatie in lopende tekst: een taalmodel dat een alinea leest moet interpreteren, een taalmodel dat een tabel leest hoeft alleen op te zoeken. Het verschil merk je bij precies de vragen waar geld in zit. Wat kost een refill bij gel op een natuurlijke nagel is voor een tekstbron een gok tussen drie tarieven die in dezelfde alinea stonden. Voor een tabel is het één rij. En omdat prijzen het snelst verouderen van alles wat een salon publiceert, wil je ze in een vorm hebben die je in dertig seconden bijwerkt in plaats van op vier pagina's terugzoekt.
+Voorbeeld: stel dat in zo'n nagelstudio met 2 stylisten 40 van de 70 berichten in 2 weken over deze 7 vragen gaan.
 
-Een tweede winst die salons vaak niet zien aankomen: zodra de duur per behandeling gestructureerd vastligt, kan de bot niet alleen antwoorden maar ook rekenen. Hij weet dan dat een balayage met knippen geen half uur maar drie uur kost, dus hij biedt geen gaatje aan dat er niet is. Dat is het punt waarop een bot van vragenbeantwoorder naar boekingsmachine gaat. Het is ook de reden dat een [24/7 chatbot voor salons](https://www.salonsmart.nl/chatbot) met een goede prijslijst in de praktijk meer oplevert dan een slimmer model zonder.
+Begin met de vragen die het vaakst komen en stop bij 15. De rest voeg je toe zodra je ziet dat de bot erop vastloopt. Twijfel je of je een bot nodig hebt of dat [een FAQ-pagina al genoeg is](https://www.salonsmart.nl/blog/chatbot-of-faq-pagina-beauty-salon), beantwoord die vraag eerst.
 
-Werk: één tot twee uur als je menu al ergens staat, een halve dag als je het nog nooit hebt uitgeschreven. Veroudert: alleen als jij je prijzen aanpast, en dan werk je één regel bij.
+### Zo schrijf je een antwoord dat boekt
 
-## Manier 4: een live koppeling via API
+Schrijf zoals je praat, en eindig met wat de klant nu kan doen. Neem de vraag over afzeggen. Het antwoord "ons annuleringsbeleid staat in de voorwaarden" is juist en levert niets op. Het antwoord "Tot 24 uur van tevoren afzeggen kost niets. Daarna rekenen we de helft. Wil je verzetten? Kies hier een nieuwe tijd." levert een verzette afspraak op in plaats van een no-show.
 
-De vierde route is de zwaarste en hoort daarom achteraan. Hier praat de bot niet met een kopie van je gegevens maar met de bron zelf: je agenda, je klantenbestand, soms je voorraad. Vraagt iemand of er donderdagavond nog plek is, dan kijkt de bot in de echte agenda in plaats van in een lijstje openingstijden. Boekt iemand, dan staat het meteen in je systeem en niet in een mailtje dat jij nog moet overtypen.
+**Werk:** 2 tot 3 uur, eenmalig.
 
-Wanneer dit de moeite waard is: zodra het antwoord op een vraag per uur kan veranderen. Beschikbaarheid verandert per uur, prijzen niet. Daarom is dit de enige categorie waarvoor een koppeling zichzelf terugverdient, en meteen de reden dat ik salons afraad om hiermee te beginnen. Ik zie regelmatig een salon die drie maanden bezig is met een koppeling terwijl er nog geen FAQ ligt. Die salon heeft in die drie maanden meer aanvragen laten liggen dan de koppeling ooit gaat opvangen. Bouw eerst de bron, dan de leiding.
+**Veroudert:** langzaam, behalve de bedragen die erin staan.
 
-Wanneer het niet de moeite is: als je agenda niet digitaal is, of als je per klant handmatig beslist wat er nog tussen past. Een koppeling maakt een rommelige planning niet netjes, hij maakt hem alleen sneller zichtbaar. En zodra er geboekt wordt wil je dat de gegevens netjes in je [klantenbestand salon](https://www.salonsmart.nl/crm) landen, met automatisch een bevestiging en een [automatische herinnering salon](https://www.salonsmart.nl/automatisering) erachteraan. Slaat dat deel over, dan heb je een snellere boeking met dezelfde no-shows. Wil je weten of dit binnen je budget past, reken dan eerst uit [wat ai voor salons kost](https://www.salonsmart.nl/tarieven) tegenover wat een halfvolle donderdagavond je kost.
+## Manier 2: je website laten uitlezen
 
-Werk: afhankelijk van je software, reken op dagen in plaats van uren. Veroudert: niet, want er is geen kopie.
+Bij deze route wijs je de bot naar je eigen site en laat je hem de pagina's lezen: je behandelpagina's, je over-ons, je tarievenpagina en je voorwaarden. De meeste chatbot-pakketten doen dit met 1 knop.
 
-## Welke combinatie past bij jouw salon
+Het addertje: je bot wordt precies zo scherp als je website. Staat er "prijs op aanvraag", dan zegt de bot dat ook. Staat er een tarief van vorig jaar, dan verkoopt de bot dat tarief. Staat er nergens hoe lang een behandeling duurt, dan gokt hij.
 
-De eerlijke samenvatting is dat dit geen keuzemenu is waar je er één van pakt. Manier 1 en 3 horen bij elke salon, want daar zitten jouw formuleringen en jouw prijzen in, en die kan geen enkele andere bron leveren. Ze zijn samen het fundament onder elke [ai-chatbot](https://www.salonsmart.nl/chatbot) die je later nog uitbreidt. Manier 2 doe je erbij omdat het bijna gratis is en omdat het je site opschoont. Manier 4 doe je pas als de eerste drie draaien en je merkt dat beschikbaarheid de vraag is waar je op vastloopt.
+### Wat je eerst op je site oplost
 
-Er is één regel die belangrijker is dan de volgorde: wijs per onderwerp één hoofdbron aan. Prijzen komen uit de prijslijst, niet uit de site. Beleid komt uit de FAQ, niet uit de voorwaardenpagina. Doe je dat niet, dan trekt de bot een prijs uit je site en een andere uit je tabel, en kiest hij er willekeurig één. Dat is de meest verraderlijke fout van allemaal, want de bot klinkt precies zo zelfverzekerd wanneer hij het mis heeft als wanneer hij het goed heeft. Twee bronnen die elkaar tegenspreken zijn erger dan één bron die krap is, want een krappe bron laat de bot netjes doorschakelen naar jou.
+Loop deze 4 punten na voordat je de bot laat lezen:
 
-Werk je veel via de telefoon, dan geldt dezelfde logica één op één voor een [ai telefonist voor salons](https://www.salonsmart.nl/voice-ai). Zelfde kennisbron, ander kanaal. Wat je één keer goed opschrijft, gebruik je op elke plek waar een klant een vraag stelt.
+- Elke behandeling heeft een duur in minuten, ook als die per klant iets schuift.
+- Elke behandeling heeft een bedrag of een vanaf-bedrag, of een zin waarom niet.
+- Je openingstijden staan op 1 plek, en die plek klopt met Google.
+- Je afzegregels staan in gewone woorden, niet alleen in een pdf.
+
+Wat je op je site oplost, lost je bot mee op, en ook voor de bezoeker die niet chat maar leest.
+
+**Werk:** 10 minuten instellen, plus de uren voor je site.
+
+**Veroudert:** gaat vanzelf mee als je pakket je site opnieuw leest. Controleer hoe vaak dat gebeurt: een scrape die 1 keer draaide en nooit ververst, houdt je oude prijzen maandenlang in leven.
+
+## Manier 3: je behandellijst als bestand
+
+![Manier 3: je behandellijst als bestand](/images/blog/ai-chatbot-trainen-salon-data-4-manieren-2.jpg)
+
+Deze manier levert het meeste op en wordt het minst gedaan. Je geeft de bot een tabel in plaats van een lap tekst. Een simpel Excel-bestand of CSV is genoeg: elke rij is 1 behandeling, elke kolom is 1 ding dat een klant kan vragen.
+
+Voorbeeld van de eerste rijen voor een salon met nagels en wimpers:
+
+| Behandeling | Duur | Let op |
+|---|---|---|
+| Gelset nieuw | 75 min | Inclusief vijlen |
+| Gel opvullen | 60 min | Binnen 4 weken |
+| Gellak handen | 45 min | Zonder verlenging |
+| Wimpers nieuwe set | 120 min | Geen mascara die dag |
+| Wimpers refill | 60 min | Binnen 3 weken |
+
+Zet de prijs in een eigen kolom ernaast in je bestand. Zo pas je een bedrag aan op 1 plek in plaats van op 4 pagina's.
+
+### Waarom een tabel beter werkt dan tekst
+
+Een tabel hoeft de bot niet uit te leggen, alleen op te zoeken. "Wat kost opvullen als mijn gel 5 weken oud is?" is voor een tekstbron een gok tussen 3 bedragen die in dezelfde alinea stonden. Voor een tabel is het 1 rij met een voorwaarde erbij.
+
+### De duur maakt van een antwoord een boeking
+
+Zodra de duur per behandeling vastligt, kan de bot ook rekenen.
+
+Stel dat iemand om 16.00 uur een nieuwe wimperset wil en je sluit om 17.30 uur. Met de tabel weet de bot dat 120 minuten niet past, en hij biedt het eerste gat aan waar het wel past. Zonder tabel biedt hij een tijd aan die jij daarna moet afzeggen.
+
+Wat een bot verder moet kunnen, staat in [wat een salon-chatbot moet kunnen](https://www.salonsmart.nl/blog/wat-moet-salon-chatbot-kunnen).
+
+**Werk:** 1 tot 2 uur als je menu al ergens staat, een halve dag als je het nog nooit hebt uitgeschreven.
+
+**Veroudert:** alleen als jij iets aanpast, en dan werk je 1 regel bij.
+
+## Manier 4: een live koppeling met je agenda
+
+De zwaarste route. Hier praat de bot niet met een kopie van je gegevens maar met de bron zelf: je agenda, je klantenbestand, soms je voorraad. Vraagt iemand of er donderdagavond nog plek is, dan kijkt de bot in je echte agenda.
+
+### Wanneer een koppeling loont
+
+Zodra het antwoord op een vraag per uur kan veranderen. Je beschikbaarheid verandert per uur, je prijzen niet. Daarom verdient een koppeling zich alleen terug voor vragen over vrije plekken. Denk aan een salon met 3 behandelaars en een volle week, waar "heb je vandaag nog plek?" de vraag is die het vaakst komt.
+
+### Wanneer je wacht
+
+Als je agenda niet digitaal is, of als je per klant met de hand beslist wat er nog tussen past. Wacht ook tot manier 1 en 3 klaar zijn.
+
+Komt er een boeking binnen, dan wil je dat die netjes in je [klantenbestand salon](https://www.salonsmart.nl/crm) landt, met vanzelf een bevestiging en een [automatische herinnering salon](https://www.salonsmart.nl/automatisering) erachteraan. Mist dat deel, dan heb je een snellere boeking met dezelfde no-shows.
+
+**Werk:** reken op dagen in plaats van uren, afhankelijk van je software.
+
+**Veroudert:** niet, want er is geen kopie.
+
+## De 4 manieren naast elkaar
+
+| Manier | Werk eenmalig | Veroudert |
+|---|---|---|
+| 1. Vragen en antwoorden | 2 tot 3 uur | Langzaam |
+| 2. Website uitlezen | 10 minuten plus site | Gaat mee met je site |
+| 3. Behandellijst | 1 tot 4 uur | Bij elke aanpassing |
+| 4. Agenda koppelen | Enkele dagen | Niet |
+
+Manier 1 en 3 horen bij elke salon. Manier 2 doe je erbij, omdat het bijna niets kost. Manier 4 komt pas als de eerste 3 draaien.
+
+## Eén hoofdbron per onderwerp
+
+Er is 1 regel die zwaarder weegt dan de volgorde: wijs per onderwerp 1 hoofdbron aan.
+
+- Bedragen en duur komen uit je behandellijst, niet uit je site.
+- Afzeggen, betalen en parkeren komen uit je vragen en antwoorden, niet uit je voorwaarden.
+- Vrije plekken komen uit je agenda, en anders uit niets: dan verwijst de bot naar je online agenda.
+
+Doe je dat niet, dan haalt de bot een bedrag van je site en een ander uit je tabel, en kiest hij er willekeurig 1. De bot klinkt dan even zeker als wanneer hij het goed heeft. Een krappe bron laat hem netjes doorschakelen naar jou. Twee bronnen die elkaar tegenspreken doen dat niet.
+
+Werk je veel via de telefoon, dan geldt hetzelfde voor een [ai telefonist voor salons](https://www.salonsmart.nl/voice-ai). Zelfde kennisbron, ander kanaal: wat je 1 keer goed opschrijft, gebruik je overal waar een klant iets vraagt.
+
+## Testen voordat de bot live gaat
+
+Zet de bot niet aan op je site voordat je hem zelf hebt ondervraagd. Zo doe je dat in een uur:
+
+1. Pak 20 echte vragen uit je WhatsApp van de afgelopen maand, in de woorden van de klant, met de typfouten erin.
+2. Stel ze een voor een aan de bot en schrijf per vraag goed, half of fout op.
+3. Stel er 3 die hij niet hoort te beantwoorden, zoals een vraag over een huidreactie of een klacht.
+4. Kijk bij elk fout antwoord welke bron het gaf, en verbeter die bron in plaats van het antwoord.
+5. Stel dezelfde 20 vragen opnieuw en ga live bij minstens 18 goed en 3 keer netjes doorgeschakeld.
+
+Voorbeeld: stel dat een wimpersalon haar bot test en 14 van de 20 goed krijgt. De 6 fouten komen allemaal uit 1 oude behandelpagina met een refill-termijn van 4 weken, terwijl de salon 3 weken aanhoudt. Na 1 aanpassing op de site zijn het er 19 van de 20.
+
+Let ook op wat er niet in hoort. Huidgegevens, allergieën en notities uit je klantdossier horen niet in de kennisbron van een bot die iedereen op je site kan aanspreken. Hoe je met die gegevens omgaat, lees je in [toestemming en het klantdossier](https://www.salonsmart.nl/blog/avg-toestemmingsformulier-salon-klantdossier).
+
+## Bijhouden met 15 minuten per kwartaal
+
+Een getrainde bot blijft alleen goed als je hem bijhoudt:
+
+- Pas een bedrag in je behandellijst aan op de dag dat je het in de salon aanpast.
+- Lees elk kwartaal de vragen die de bot niet kon beantwoorden en voeg de 3 die het vaakst kwamen toe.
+- Controleer 1 keer per kwartaal of je website opnieuw is uitgelezen.
+- Stel na elke nieuwe behandeling of nieuwe regel dezelfde 5 testvragen opnieuw.
 
 ## Veelgestelde vragen
 
-**Hoe lang duurt het voordat een chatbot goed getraind is?**
+### Hoe lang duurt het voordat een chatbot goed getraind is?
 
-Voor de eerste bruikbare versie reken je op een dag werk verspreid over een week: een paar uur voor je FAQ, een uur voor je prijslijst, tien minuten voor de scraping. Daarna is het bijhouden. De salons die hier vastlopen zijn niet de salons die weinig tijd hadden, maar de salons die alles tegelijk perfect wilden hebben. Zet de eerste vijftien vragen live en breid uit op basis van wat de bot mist.
+Voor een eerste bruikbare versie reken je op 1 dag werk verspreid over een week: 2 tot 3 uur voor je vragen en antwoorden, 1 tot 2 uur voor je behandellijst, 10 minuten voor het uitlezen van je site en een uur voor de test. Zet de eerste 15 vragen live en breid uit op wat de bot mist.
 
-**Moet ik technisch zijn om dit te doen?**
+### Moet ik technisch zijn om dit te doen?
 
-Voor de eerste drie manieren niet. Een FAQ schrijf je in Word, een prijslijst in Excel, en scraping is bij de meeste platforms één veld waar je je websiteadres in plakt. De vierde manier, de koppeling, is wel technisch werk, en dat is precies de reden dat hij achteraan staat en niet vooraan.
+Voor de eerste 3 manieren niet. Je vragen schrijf je in Word, je behandellijst in Excel, en je site laten uitlezen is meestal 1 veld waar je je webadres in plakt. De koppeling met je agenda is wel technisch werk.
 
-**Wat als de chatbot toch iets verzint?**
+### Wat als de chatbot toch iets verzint?
 
-Dat heet hallucineren en het gebeurt vooral als de bot geen bron heeft voor de vraag. De oplossing is geen slimmer model maar een duidelijke instructie plus een uitweg: laat hem zeggen dat hij het niet zeker weet en de vraag doorzetten naar jou. Een [ai chatbot voor jouw salon](https://www.salonsmart.nl/chatbot) die netjes doorschakelt is meer waard dan een die altijd een antwoord geeft. Vragen over huidreacties, allergieën of een klacht horen sowieso altijd bij een mens.
-
-**Hoe vaak moet ik de informatie bijwerken?**
-
-Prijzen meteen als je ze aanpast, dat is de enige die echt urgent is. Je FAQ elk kwartaal even doorlezen. Je scraping laat je automatisch verversen als je platform dat kan. Zet er één moment per kwartaal voor in je agenda, dan blijft het een kwartiertje in plaats van een middag.
-
-**Lees ook:** [Wat een beauty-salon-chatbot moet KUNNEN: eerlijke functielijst](https://www.salonsmart.nl/blog/wat-moet-salon-chatbot-kunnen) →
+Dat gebeurt vooral als hij geen bron heeft voor de vraag. De oplossing is geen slimmer model, maar een duidelijke opdracht plus een uitweg: laat hem zeggen dat hij het niet zeker weet en de vraag naar jou doorzetten. Een bot die netjes doorschakelt is meer waard dan een die altijd iets zegt. Vragen over huidreacties, allergieën of een klacht horen altijd bij een mens.
 
 ## Conclusie: eerst inwerken, dan aan de balie
 
-Terug naar die nieuwe medewerker. Het verschil tussen iemand die na een week zelfstandig aan de balie staat en iemand die na een week nog steeds elke vraag naar achteren roept, zit zelden in hoe slim ze is. Het zit in of jij de tijd hebt genomen om haar te vertellen hoe het hier gaat. Bij een chatbot is dat niet anders, met één verschil in jouw voordeel: deze inwerkweek doe je één keer, en daarna staat hij er elke avond om elf uur nog.
+Terug naar die nieuwe medewerker. Of ze na een week zelf aan de balie staat, hangt zelden af van hoe slim ze is en vooral van of jij vertelde hoe het bij jou gaat. Bij een chatbot is dat niet anders, met 1 verschil: die inwerkweek doe je 1 keer, en daarna staat hij er elke avond om 11 uur nog.
 
-Dus geef je bot zijn inwerkweek. Schrijf je vijftien vragen op, zet je behandelmenu in een tabel, laat hem je site lezen, en wacht met de koppeling tot de rest staat. Bij SalonSmart doen we die vier stappen samen met je, in die volgorde, en pas als de antwoorden kloppen zetten we de widget aan. Jij verwent je klanten, wij regelen de rest. Benieuwd welke vragen je site nu onbeantwoord laat en welke van deze vier het meest oplevert? Begin met de [gratis ai scan voor salons](https://www.salonsmart.nl/gratis-scan), dan zie je binnen een paar minuten waar het lekt. Geen bot die staat te gokken, gewoon een die weet hoe het bij jou gaat.
+Geef je bot dus zijn inwerkweek. Schrijf je 15 vragen op, zet je behandellijst in een tabel, laat hem je site lezen, test hem met 20 echte vragen en wacht met de koppeling tot de rest staat. Bij SalonSmart doen we die stappen samen met je, en pas als de antwoorden kloppen gaat de chat aan. Jij verwent je klanten, wij regelen de rest. Wil je weten welke vragen je site nu open laat en welke manier bij jou het meeste oplevert? Begin met de [gratis ai scan voor salons](https://www.salonsmart.nl/gratis-scan).
