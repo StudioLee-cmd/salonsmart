@@ -4,20 +4,20 @@
   "sha256": "398b558297fabe0ecb37f642c00d944c4a4d405cfe3951ca9836e88532a8d9f9"
  },
  "ai-chatbot-trainen-salon-data-4-manieren": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "5b2818103a32c36fc6dfe4a83e1e25699401b9674ce68a4bd941100a1c165936"
+  "lastmod": "2026-12-04T03:23:13+01:00",
+  "sha256": "7c5418dac2216016eb90c34af12fa3d74fc48b48a2f3b3f91afad92cefa98e37"
  },
  "ai-telefonist-trainen-behandelnamen-verstaan": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "78ae86791fc25fab87e6b60756c534c4b3a6f3f49188fe9f42f9a7a6bafebbcb"
  },
  "ai-telefoniste-voor-salons": {
-  "lastmod": "2026-11-12T19:36:48+01:00",
-  "sha256": "5c2d89bbf0253ad75b0cd97cf7f0345ae7304bfac7ecccd3b73b811388a85798"
+  "lastmod": "2026-12-18T01:07:30+01:00",
+  "sha256": "c6b752be4c65811f62d2d3c8d37e678229367627d2ec1ae5259c9cc6b16cebda"
  },
  "automatische-herinneringen-salon": {
-  "lastmod": "2026-11-12T19:36:48+01:00",
-  "sha256": "42952520db743771779f841b769c45e453b2dcd78aa7ad8e75ccc178155069f2"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "8aa6973b8d37377bb4e360fc32de5f54da76b37dc324b1a0234c0859f9088bcd"
  },
  "avg-toestemmingsformulier-salon-klantdossier": {
   "lastmod": "2026-11-14T21:14:57+01:00",
@@ -31,9 +31,13 @@
   "lastmod": "2026-11-12T19:36:48+01:00",
   "sha256": "21057bf0ea13ad7dff39c7b6a8e09591f2bc0abe4009caf1dfbb84c64b3b7c35"
  },
+ "behandelpagina-of-prijslijst-salonwebsite": {
+  "lastmod": "2026-12-02T01:19:59+01:00",
+  "sha256": "1d68137bb9cfdab248b7c204c0981252254875f46326cbe37d7df38963461a1e"
+ },
  "beste-beautysalon-software-2026": {
-  "lastmod": "2026-11-12T19:36:48+01:00",
-  "sha256": "ef53496822471a71a7fe67169ff4446d9d97144794c5abc0eb2118c750280c4c"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "a31547903f65b7bddfd2750f03e84053f47f9e2ee1ed0ca9db0aa2ffb4e82a30"
  },
  "boekhouding-automatiseren-salon-factuur-tot-payout": {
   "lastmod": "2026-11-12T19:36:48+01:00",
@@ -56,12 +60,20 @@
   "sha256": "2c371d9724e993e99ff9673488376a3e004a0f33ae65369a8ac70c16ac60897a"
  },
  "concurrentieanalyse-beautysalon-onderscheiden": {
-  "lastmod": "2026-11-12T19:36:48+01:00",
-  "sha256": "983a11e632c9cfb58a26eef54463ba2313fb66f8207a49e5319e43fbd28997aa"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "baec2f06e854ff292d4da2b4b45d9d617ef2dacb47095f842c518b9e5e1d5a53"
+ },
+ "cookies-tracking-salonwebsite": {
+  "lastmod": "2026-11-27T02:39:57+01:00",
+  "sha256": "2c750f46b04f08de8e8bf604ed246e68d8c93d4bd845a0d96c0af9e9e06f8c72"
  },
  "crm-implementatie-salon-5-dagen": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "ba2a7dc1cfd81b46bad91c93c57a1f34032232914bd3bae8ef83365a74a42158"
+ },
+ "digitale-telefonist-naast-receptie-salon-grens": {
+  "lastmod": "2026-12-21T01:51:14+01:00",
+  "sha256": "0c01a6c03b05df886c3473cae36b31e820467a5e596d9b2876b35415b9165917"
  },
  "dubbele-boekingen-voorkomen-salon-agenda": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -72,16 +84,20 @@
   "sha256": "66ca491e416a3af1c26eb39584b8e975b096c83557c17a7da3e636ec34584c64"
  },
  "email-marketing-beautysalon-klantcontact": {
-  "lastmod": "2026-11-12T19:36:48+01:00",
-  "sha256": "37c51509c7a54058214579518a312c5a11e857f6be0ca0c4c06f7da5ca998770"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "3c639fc817bb3b07fa41e9b067460ad2d2de67ad5c043ba470f6fe0f8ad18d7a"
+ },
+ "facebook-lokaal-salon-2026-zinvol": {
+  "lastmod": "2026-12-16T05:26:03+01:00",
+  "sha256": "b8c1c2d0f19075c955315ac2c7ad892cc5b14d9e0fb9fb9b8c93c9b121aaff89"
  },
  "fresha-alternatief-salon": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "a3a1fb7ccf76482c5b94bb9216295116cc464bc7dc1603b3990a2b7d7ece72d7"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "29264797e35013f752efce3b41546ccf4628caec535b1be629567c24ad8ddb4f"
  },
  "google-bedrijfsprofiel-beautysalon": {
-  "lastmod": "2026-11-12T19:36:48+01:00",
-  "sha256": "5a5055f18e8f8ab101978931ad27adfa724b7605181879d4c81f396ebebee071"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "24068e9e86837e952e0ea93766df436bf18af4719d1287bb7359c514a1cd86fa"
  },
  "google-maps-reviews-salon-sterren-niet-genoeg": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -95,17 +111,21 @@
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "9d2d9f2537b827fa968a9226d15b3f5936a554822dc6a7e951bbd0ec12ff49f3"
  },
+ "heractivatie-mailflow-salon-inactieve-klanten": {
+  "lastmod": "2026-12-07T02:48:17+01:00",
+  "sha256": "3a9a9b0c183e88be6874556945ca533919607a56c2d0c56db1ba8a730abb4ade"
+ },
  "hoe-ai-salons-helpt": {
-  "lastmod": "2026-11-12T19:36:48+01:00",
-  "sha256": "5654ee9eb721756e7e6bcd3402b844df276e6b8989a83bc56ed8f8a1ddd41fd7"
+  "lastmod": "2026-12-16T05:26:03+01:00",
+  "sha256": "fb9cab0f8f62d14aff510ece841f10fb51508db3b6449172634751f1d15b8685"
  },
  "hoe-beauty-salons-ai-gebruiken-groei-klantbehoud": {
-  "lastmod": "2026-11-12T19:36:48+01:00",
-  "sha256": "e31d121cab05b2fb5179642fe2a88a2c07edd70d0801034c0afa9d63a52a449c"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "9d2d88c0628da178b53d96fbbfbbb8b5f06deb1362fe905a6e843bc18303c9fc"
  },
  "hoe-een-beauty-salon-meer-klanten-krijgt-via-google": {
-  "lastmod": "2026-11-12T19:10:10+01:00",
-  "sha256": "a460ec93a42d6bf0bba402308f24c3ea0557fe5e9089f6557318d3d85680488b"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "bcaab9af6de2ec235e0537acb32ddc62028e51586f47e2f3a68dc1abd614a9d7"
  },
  "hoe-klanten-beautysalon-vinden-2026": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -128,28 +148,32 @@
   "sha256": "814d0e74ba730cc56234e6d181101a89088f0d1220fb2a1ba2d292c017a004fd"
  },
  "klantbehoud-beautysalon-vaste-klanten": {
-  "lastmod": "2026-11-12T19:10:10+01:00",
-  "sha256": "25721c18afcf5d6807dbd951f4e179a468ad90b82c6424d38c65330819f6b554"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "c2555cfe422f27455f203088f9ea20826a14c0d8084ab827aace183bc9279ea0"
  },
  "klantcommunicatie-beautysalon": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "67fe4f37b5d51ee28278a0f94270fa650f306ead5091bae3f151db1aa9abfd49"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "9b6b3ef9eede27f9d81710b82e4d486ceb28f1c6054ac9fbcb5299aaa281d9b0"
+ },
+ "klantenbestand-overzetten-nieuw-salonsysteem": {
+  "lastmod": "2026-11-27T02:39:57+01:00",
+  "sha256": "1f469421b22f1ca1a7aecb0c3e547d3394220f8936e6ee9e7b18807a39360a81"
  },
  "klantretentie-beautysalon-meer-winst": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "c74bb3b7d1f1dcc6c16b715d6a0b92aba20e8abd3b0c03e69be2bbac5f4358c0"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "002702b57b60238077b1338d7fc37063f9d3a6d94c5f565ea132b2c44fa85f3d"
  },
  "klantsegmentatie-salon-vip-klanten": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "c69a51f6cda06e098517d2c5e41ead5926e248eeb9d4c4c2700a4446abe2ee50"
  },
  "leadgeneratie-beautysalon": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "3caa513028d1998587b3b58309aac4f69425bf628363f80cf65104ef011747bd"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "1fde341e1553a42d7d08489c8a1671e1ba0ed2ff8b1d733e8211f110bf74f957"
  },
  "leads-opvolgen-beautysalon-boekingen": {
-  "lastmod": "2026-11-12T19:10:10+01:00",
-  "sha256": "db103ccb1eed53ee40d0a35115d376e1747c9e153a4f61fcc5c59eb6eec8ce63"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "b30e910e1fcc6dbcf49d2c63cd78a5199d8959d3a821692e280dc9873ab1abe9"
  },
  "leads-opvolgen-salon-meer-boekingen": {
   "lastmod": "2026-11-12T19:10:10+01:00",
@@ -160,20 +184,20 @@
   "sha256": "85aa5c42e626edd2df8dacf56307b2faad5d60adca9d85fb668274048a39b015"
  },
  "lokale-seo-beautysalon-meer-klanten": {
-  "lastmod": "2026-11-12T19:36:48+01:00",
-  "sha256": "cf1b21e5b21f1686848297f05ea40e8772b04062991ad1db1083f3aafd5d37c5"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "920747938d43b68fb1cd274f4b5dae8df1dc362d2c4c930ec64ee306e75a945b"
  },
  "managed-ai-vs-agency": {
   "lastmod": "2026-11-12T19:36:48+01:00",
   "sha256": "6bde80dcba25673d3d4ca3dba1795456a7812546a42e8be5a3b491f3078490f2"
  },
  "massage-sportmassage-aanbieden-beauty-salon": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "2b2a1bbed3c194b0609238e534dbe85aac0afcd6d74598f5e1010bde20802bb1"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "2b8dd54d18d7db83e53b078cc659159c820301e31825139e8b4dfbb70cc330b0"
  },
  "meer-google-reviews-beauty-salon": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "fb5f9df1462fee53c009410b86dc89a1cbd2bb2b00d574284e48af5262a00980"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "98fa74c17944714abb0c1e1a32dd2e5b0d6b8ff60060758d1959d709d49e2ffe"
  },
  "meertalige-ai-telefonist-salon-engels-pools": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -183,17 +207,21 @@
   "lastmod": "2026-11-12T19:36:48+01:00",
   "sha256": "b033c7ef6de0052c0b4f4b4e2362d52359109629e1c68853971cd8ef7d1fb07f"
  },
+ "mobiele-salon-website-conversie-verbeteringen": {
+  "lastmod": "2026-12-23T02:38:32+01:00",
+  "sha256": "fbe4675a178f839336d4365c02e6e3accd78304cfcce965b4bf6d8303f419ab7"
+ },
  "mond-tot-mondreclame-beautysalon": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "b101c92a625c52aeb4346b0c6f04f11adb322b13bc2f8bc5164609fcbf09d9bf"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "763c6d746a95dfd4bb7a4f158eabb19aaac36f0ad042ad65f271faadd8ec4606"
  },
  "nagelstudio-aan-huis-starten-eerste-20-klanten": {
   "lastmod": "2026-11-15T06:04:13+01:00",
   "sha256": "1f76702be00d775ef0c02550af183b3cedde1a142ab5ff62d00008fef51214fb"
  },
  "nagelstudio-segment-toevoegen-beautysalon-rendement": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "3458d07f50a04405bf871c77c6de662d8df0bdd534b6f68bb2dde5e0dae3ae0c"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "2349a2bf75d5da3fbd569b691bd569ec3c92d1b677355d083860a10b16a6c344"
  },
  "nfc-qr-review-kaart-salon-google-reviews": {
   "lastmod": "2026-11-12T19:36:48+01:00",
@@ -204,8 +232,8 @@
   "sha256": "69b5c17fa0f65afe2732373536fc22f8e63c7b44683bcb25a199afc48ea5ed23"
  },
  "no-shows-beautysalon-aanpakken": {
-  "lastmod": "2026-11-12T19:36:48+01:00",
-  "sha256": "e9c2c1f253a1bc48bbcece5a7d13eba488c850f2a3791bb95ca5789f62b9838b"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "aae0e0d516b058994873bea277cf438c97bf49ef57cb8c1374da599449ed6ef6"
  },
  "no-shows-salon-behandelingen-gemist": {
   "lastmod": "2026-11-12T19:10:10+01:00",
@@ -216,44 +244,48 @@
   "sha256": "270d15eacbb06484e61a1251fc45f55cc81662520e8e0f49a8303b349c31b9ff"
  },
  "online-boeken-beautysalon-verwachting-2026": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "925be33e30783a84a0aeb7dec4f4440ce4c780a223c70aed46217552a9b8da5a"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "3106afff5eaf143d95760b86d7716e08832b10bccedd1752b0242088c33580ed"
  },
  "online-boekingsformulier-fouten-salon-conversie": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "de6e69258a158b783acfaeecbc8c2019daa6a5eb1a166e588d2b61780f73c065"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "cbd7eb792b4133cdc0d8370f3c3442ea385ef1b1f7722c61a95780e219ff3ae7"
  },
  "online-reputatie-beautysalon": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "7bf069b730b6af4f6e0f12bafa646d78292708691074936cfa564a984e19d464"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "2e7dea2160ad7e6a6554bd7e63fb1028efac307302234ff2542a4ce093c27f92"
  },
  "pedicure-voet-spa-wellness-niche-salon-2026": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "85477aa3d7ee25552d3204f6579d8e9a4d9bee00b61e7f91f5e7c9175ee26410"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "eb636eed835f2dbadab4dea857ccc6963fc796121004b0a96adabf358020e670"
  },
  "permanente-make-up-pmu-microblading-beauty-salon-vergunning": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "a25dec004f3eea5ea56343baf2cbb3e6193c1b0ba660e0424aebc41d30f2b0db"
  },
  "personal-branding-beautysalon": {
-  "lastmod": "2026-11-12T19:36:48+01:00",
-  "sha256": "8c05f6d3a0a3209da289785d75e3a7d408725f72c03c3704b113d67d75127934"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "5d771cf12765608c7d130a75c1daacbea6f68843de84eeedfacc9957bfc20898"
+ },
+ "personal-branding-stylist-salon-volle-agenda": {
+  "lastmod": "2026-12-09T04:00:53+01:00",
+  "sha256": "6d7282c1ab3dbae868e7e7ad98a2d61a59f1c3f30d93ce46de987fa21046d9ad"
  },
  "personeel-behouden-salon-verloop-voorkomen": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "bbbe8200640494c20f25b43a3e10dd145d7bd7c4955c756570fdf96a73385dd1"
  },
  "personeel-vinden-salon-2026": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "0cc3d5f1390834c5c8d7c80c1108328edcadb2c29110addc5844cc01e4977ed6"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "863702817b7cb66b378b858b39b3ba7d871178852c4dff2d45604c2aef4d0aa4"
  },
  "portfolio-beautysalon-opbouwen-klanten": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "958bcd7a7d4538203c439f3749a36188f1bbd69f266499fcc88cb3888c3d66b7"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "2fbc0074c4e0960e7bef466d9793ed7977994da18500dec724c8aeb3c4161ddc"
  },
  "prijzen-salonwebsite-wel-of-niet": {
-  "lastmod": "2026-11-12T19:36:48+01:00",
-  "sha256": "4964abe25cacccf4c8085f5a9b1d901e3fe25652b5c53f63567077f86cfbdbe2"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "2b76d9cc5631a3fc2b0e127415683d94e0c0208ec806e2b4fad17e23dc802be1"
  },
  "review-borden-of-kaartjes-salon-wat-werkt": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -272,12 +304,12 @@
   "sha256": "b708081fcc8714799eef16ad4d0bee3a4156205fd115f48fc86309363017a490"
  },
  "reviews-beautysalon-automatisch-verzamelen": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "8d36dc2a01edf5468618bed6f2b8dc9660fdb64c4ed422599d6c3fcec268bcfc"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "45883923789c3b9768fd4319d24eca69c4fb7a7e984759dfc60ce2e71d8120dc"
  },
  "robot-doet-nagels-sneller": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "3e9dcc8f9fe1493e0cb475437d646809b9fd9eb85ab8907f21ea04eb24554b69"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "5fb05c3a621a6bfeacc3e72de5798f7a87916fdfd56cf1957120e763872b2b16"
  },
  "salon-24-7-bereikbaar-avondboekingen-opvangen": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -296,60 +328,68 @@
   "sha256": "3dd0b4bf8af7e6b31a7995e2a0401c9976b347ee0652ae4620783a4b485a1ae1"
  },
  "salon-pos-software-kassasysteem-eisen": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "aaf71eb99b7207c348e7c25e7947184f738de350034c6115c4055a4aa62fd6bb"
+  "lastmod": "2026-11-27T02:39:57+01:00",
+  "sha256": "03f2cbf0835884fa974f672c6670997118cf7df64504acc96e8e815f2402acbb"
  },
  "salon-upsells-6-manieren-hogere-besteding": {
-  "lastmod": "2026-11-12T19:36:48+01:00",
-  "sha256": "7df1886392d8a78263e1ef97691f68947c2cfba02b860fda9a7b6864f449c1a1"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "f3c8dd28d82a8014643cf160f2b7c8bf05b7a7ec3981246a4a157cc5e294dff6"
  },
  "salon-vindbaar-chatgpt-ai-search": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "f1ae51bede0c8ecae875747d0c0643702a82df188da37def5cd077b3df6fbbc9"
+  "lastmod": "2026-11-15T16:23:08+01:00",
+  "sha256": "7ecd8fbb8c92cad1ef46e12c237024f70690e1b81af0c12f43feb9a3c12e30c6"
  },
  "salonautomatisering-uren-per-week-terugwinnen": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "e9edd0e37730cd71438dc4bbad1ab247765735eb59933ac9efabcf476402e03f"
  },
  "salonwebsite-boekingsmachine": {
-  "lastmod": "2026-11-12T19:10:10+01:00",
-  "sha256": "fb5f516b563c199a5b2d926f86ef0f3b39de8ac79ea7f2b5e22c3e2b01b6b8f8"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "c42b1521fdc815c79a5d3a3255ae7d87fb76022dee6c36c7657f01bf2c1feb10"
  },
  "samenwerken-als-beautysalon-partnerschappen": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "662893191148d28de7330d49efc4a48358d48d4daf02d75987becfcf5e2bf9d7"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "ee217028360a95db57f5820f97ac32823cbf1ebf9d0673ca68884ef2259eaf5f"
+ },
+ "schema-markup-salon-openingstijden-behandeltijden": {
+  "lastmod": "2026-12-16T05:26:03+01:00",
+  "sha256": "906beee2efee56cb4a8e841c455761c03d71afdc03d7f8df710bd280c8dca040"
  },
  "schoonheidssalon-avondbezoekers-vasthouden": {
-  "lastmod": "2026-11-12T19:10:10+01:00",
-  "sha256": "fce22ba51efec523ab48f6c9404a967be0cac5fcad897ef03e33ee0ad6a45d0d"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "ed21fd8596fd00ad1fa5425057408e2a31967de349dc42e9695a880fad1b629a"
  },
  "schoonheidssalon-leads-opvolgen-dm-naar-boeking": {
-  "lastmod": "2026-11-12T19:10:10+01:00",
-  "sha256": "6197f449c355588d2aba23ad9cc1cc8489259aa4d8de238ed39583448c1bbbec"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "9f836be0c1c731718da0f8fb83196279e6c214b6aec4fd966b9b48ea96430290"
+ },
+ "schoonheidssalon-of-kapsalon-google-categorie": {
+  "lastmod": "2026-11-30T02:33:40+01:00",
+  "sha256": "247c02390cb09cab4939a20f4cd94c1bfa1c32073964b2efbaa6071e96796553"
  },
  "schoonheidssalon-vindbaar-google-tips": {
   "lastmod": "2026-11-12T19:10:10+01:00",
   "sha256": "7b2adbe595cc216d36dc72f854f9e8b36334c4eeede6cdd8f9d84e256794d43e"
  },
  "seizoensmarketing-beautysalon-acties": {
-  "lastmod": "2026-11-12T19:36:48+01:00",
-  "sha256": "d5d97f832478b9a34ce41602cf3deb8153380b285db1047a38337d8f3b110a30"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "2b7debf9c52b25cad9f5e2755878ba1216dc93ca370005bc866b2fc4822ce872"
  },
  "social-media-beautysalons-instagram": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "c385d0ccf6c73ff57f3bac69572b52842cfee9bc12a3a41a9bd713d2a6b513db"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "d38307fcd1bd94cd1a5dfbd46ecd237e04267b63b35caf21f8a8ab5a95539410"
  },
  "social-media-voor-salons": {
   "lastmod": "2026-11-12T19:10:10+01:00",
   "sha256": "f4abd1e26d076e0c8df708b48ff1ddac9d868b21f6c2c1266706f712a78e09ab"
  },
  "specialisatie-salon-meer-klanten": {
-  "lastmod": "2026-11-12T19:36:48+01:00",
-  "sha256": "716f2c28a314745e4531c55ed5cf0f2c1004c14b316b2a96df159976f1559432"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "a8dadaadb6f0f5b709ed9bda1df7eae4e4f21a05dcb3ff71475f5def9267b1fa"
  },
  "specialiseren-beautysalon": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "427db7b8a7854e9c9f81ebf8f03c4770b34bc5e54623ef90c85fc16f5433893b"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "d5729249b78e45adfbe79098e496902d6a93c8d45293f8a7e7df9085a43ac410"
  },
  "stadspaginas-beautysalon-ranken-per-stad": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -360,24 +400,24 @@
   "sha256": "10384c4fdd19817819409df6a706ae74e693b035e0a9e5898111ff7c30570e1e"
  },
  "treatwell-alternatief-beautysalon": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "f338c9d55363ba37f3a4215f32664c4c91352954ae685fe3f97e41ca8c5ec9c3"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "58b52034d2b12e3ec66ccbf70a6ccd30d4df1f4f579a6cb82aff401c0801de12"
  },
  "treatwell-alternatief-salons-eigen-boekingssysteem": {
-  "lastmod": "2026-07-25T18:48:59+02:00",
-  "sha256": "a4841d446fb02aa71e3b3b86bf17b049378eea8d484aea1768a84fc4734af34d"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "ad095c4829163bd7bb8247548f7140d25948c1a6314e409e7ab2216fab4ca271"
  },
  "treatwell-salonized-eigen-systeem-3-beslismomenten": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "a0261e40f65babcd3de53564e7714d066ac13850f2fc3050835ec63e459c9392"
  },
  "treatwell-vs-salonsmart-welke-past-bij-jouw-beautysalon": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "8a3627eb10f4f0001ac4109ce9e3860f29317e1023698209298c30a486b0e762"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "b69aa86c37566391b0155d39fbf34fbdbbc5b6b86d70d7e844cfc450886851ba"
  },
  "upselling-beautysalon-meer-omzet-per-klant": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "01d8e1e06ef8954e4285a6436249e914b24e5cc2b5cdd06b31e6df9d5f8592ac"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "9d6ef3bb40d1a0c144bc3ad2e8e528b008296e2140809e7ac93d70d3aea114be"
  },
  "upselling-salon-meer-omzet": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -388,8 +428,8 @@
   "sha256": "f774ec4ecb14617d8a3563aea6b59fe99d7ed12f339573acfcc2210c99ba66d7"
  },
  "voice-ai-vs-antwoorddienst-salons-roi": {
-  "lastmod": "2026-11-12T19:10:10+01:00",
-  "sha256": "00caa3c6be93b3e9c895edfeb798d9b58c3dabef08af71f1bc6302291be6cc33"
+  "lastmod": "2026-11-20T15:53:04+01:00",
+  "sha256": "1e4dd84e3d3b16e274c688c0483db03bed4782e2e38a0b0ad9435e67a3b683d2"
  },
  "voice-ai-vs-voicemail-salon": {
   "lastmod": "2026-11-15T16:03:54+01:00",

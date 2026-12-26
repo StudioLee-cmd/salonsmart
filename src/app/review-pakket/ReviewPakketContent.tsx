@@ -38,13 +38,14 @@ export default function ReviewPage() {
                 >
                     <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden border border-gray-200 dark:border-gray-700 shadow-2xl">
                         <Image
-                            src="/images/services/review-pakket-hero.jpg"
+                            src="/images/services/review-pakket-hero.jpg" aria-describedby="ai-beeld-review-pakket-hero"
                             alt="NFC review-kaartje en telefoon met een 5-sterren review op de balie van een beautysalon"
                             fill
                             priority
                             className="object-cover"
                             sizes="(max-width: 1024px) 100vw, 1024px"
                         />
+                        <AiLabel id="ai-beeld-review-pakket-hero" />
                     </div>
                 </motion.div>
             </section>
@@ -96,12 +97,13 @@ export default function ReviewPage() {
                     >
                         <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden border border-gray-200 dark:border-gray-700 shadow-xl">
                             <Image
-                                src="/images/services/review-pakket-workflow.jpg"
+                                src="/images/services/review-pakket-workflow.jpg" aria-describedby="ai-beeld-review-pakket-workflow"
                                 alt="Saloneigenaar bekijkt de groei van haar reviews op een laptop"
                                 fill
                                 className="object-cover"
                                 sizes="(max-width: 1024px) 100vw, 1024px"
                             />
+                            <AiLabel id="ai-beeld-review-pakket-workflow" />
                         </div>
                         <p className="text-center text-sm text-gray-500 dark:text-gray-400 mt-3 max-w-2xl mx-auto">
                             Zie je aantal reviews groeien. Elke 5-sterren-review versterkt je positie in Google en je instroom van nieuwe klanten.
@@ -122,12 +124,13 @@ export default function ReviewPage() {
                             className="relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-gray-200 dark:border-gray-700 shadow-xl"
                         >
                             <Image
-                                src="/images/services/review-pakket-section.jpg"
+                                src="/images/services/review-pakket-section.jpg" aria-describedby="ai-beeld-review-pakket-section"
                                 alt="Laptop met een review-kaart en vijf sterren op de balie van een beautysalon"
                                 fill
                                 className="object-cover"
                                 sizes="(max-width: 768px) 100vw, 50vw"
                             />
+                            <AiLabel id="ai-beeld-review-pakket-section" />
                         </motion.div>
                         <motion.div
                             initial={{ opacity: 0, x: 30 }}
@@ -199,3 +202,4 @@ export default function ReviewPage() {
 
 // Helper for icon import in map
 import { BsCheckCircleFill } from 'react-icons/bs';
+import AiLabel from '@/components/AiLabel';

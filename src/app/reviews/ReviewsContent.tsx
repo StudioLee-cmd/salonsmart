@@ -21,6 +21,7 @@ import {
   BsQuestionCircle,
 } from "react-icons/bs";
 import { siteDetails } from "@/data/siteDetails";
+import AiLabel from '@/components/AiLabel';
 
 const niche = 'salon';
 const nichePlural = 'salons';
@@ -199,13 +200,14 @@ export default function ReviewsContent() {
         >
           <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden border border-[var(--card-border)] shadow-2xl">
             <Image
-              src="/images/services/reviews-hero.jpg"
+              src="/images/services/reviews-hero.jpg" aria-describedby="ai-beeld-reviews-hero"
               alt="Klant laat vanuit de salonstoel een 5-sterren review achter op haar telefoon"
               fill
               priority
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 1024px"
             />
+            <AiLabel id="ai-beeld-reviews-hero" />
           </div>
         </motion.div>
 
@@ -326,12 +328,13 @@ export default function ReviewsContent() {
         >
           <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden border border-[var(--card-border)] shadow-xl">
             <Image
-              src="/images/services/reviews-workflow.jpg"
+              src="/images/services/reviews-workflow.jpg" aria-describedby="ai-beeld-reviews-workflow"
               alt="Saloneigenaar krijgt direct een melding van een nieuwe 5-sterren review"
               fill
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 1024px"
             />
+            <AiLabel id="ai-beeld-reviews-workflow" />
           </div>
           <p className="text-center text-sm text-foreground-accent mt-3 max-w-2xl mx-auto">
             Na elke behandeling vraagt het systeem automatisch om een review: meer 5-sterren, meer nieuwe klanten.
@@ -501,12 +504,13 @@ export default function ReviewsContent() {
               className="relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-[var(--card-border)] shadow-xl"
             >
               <Image
-                src="/images/services/reviews-section.jpg"
+                src="/images/services/reviews-section.jpg" aria-describedby="ai-beeld-reviews-section"
                 alt="Overzicht van binnengekomen 5-sterren reviews op een tablet in de salon"
                 fill
                 className="object-cover"
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
+              <AiLabel id="ai-beeld-reviews-section" />
             </motion.div>
             <motion.div
               initial={{ opacity: 0, x: 30 }}

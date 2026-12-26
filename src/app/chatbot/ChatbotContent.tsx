@@ -18,6 +18,7 @@ import {
   BsXCircle,
 } from "react-icons/bs";
 import { siteDetails } from "@/data/siteDetails";
+import AiLabel from '@/components/AiLabel';
 
 const niche = siteDetails.niche?.toLowerCase() || "bedrijven";
 const nicheSingular = niche.endsWith("s") ? niche.slice(0, -1) : niche;
@@ -165,13 +166,14 @@ export default function ChatbotContent() {
         >
           <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden border border-[var(--card-border)] shadow-2xl">
             <Image
-              src="/images/services/chatbot-hero.jpg"
+              src="/images/services/chatbot-hero.jpg" aria-describedby="ai-beeld-chatbot-hero"
               alt="AI chatbot vangt 's avonds vragen op in een gesloten beautysalon"
               fill
               priority
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 1024px"
             />
+            <AiLabel id="ai-beeld-chatbot-hero" />
           </div>
         </motion.div>
 
@@ -270,12 +272,13 @@ export default function ChatbotContent() {
         >
           <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden border border-[var(--card-border)] shadow-xl">
             <Image
-              src="/images/services/chatbot-workflow.jpg"
+              src="/images/services/chatbot-workflow.jpg" aria-describedby="ai-beeld-chatbot-workflow"
               alt="Klant stelt vanuit de wachtruimte van de salon een vraag via de chatbot"
               fill
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 1024px"
             />
+            <AiLabel id="ai-beeld-chatbot-workflow" />
           </div>
           <p className="text-center text-sm text-foreground-accent mt-3 max-w-2xl mx-auto">
             Een klant stelt 's avonds een vraag via de chatbot. Jij krijgt direct een melding via WhatsApp.
@@ -323,12 +326,13 @@ export default function ChatbotContent() {
             className="relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-[var(--card-border)] shadow-xl order-2 md:order-1"
           >
             <Image
-              src="/images/services/chatbot-section.jpg"
+              src="/images/services/chatbot-section.jpg" aria-describedby="ai-beeld-chatbot-section"
               alt="Website-chatbot van een salon op een telefoon aan de balie"
               fill
               className="object-cover"
               sizes="(max-width: 768px) 100vw, 50vw"
             />
+            <AiLabel id="ai-beeld-chatbot-section" />
           </motion.div>
           <motion.div className="order-1 md:order-2">
           <h2 className="text-2xl md:text-3xl font-bold mb-6">

@@ -21,6 +21,7 @@ import {
   BsQuestionCircle,
 } from "react-icons/bs";
 import { siteDetails } from "@/data/siteDetails";
+import AiLabel from '@/components/AiLabel';
 
 const niche = 'salon';
 const nichePlural = 'salons';
@@ -197,13 +198,14 @@ export default function SEOContent() {
         >
           <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden border border-[var(--card-border)] shadow-2xl">
             <Image
-              src="/images/services/seo-hero.jpg"
+              src="/images/services/seo-hero.jpg" aria-describedby="ai-beeld-seo-hero"
               alt="SEO voor salons: Google-ranking dashboard op een laptop aan de salonbalie"
               fill
               priority
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 1024px"
             />
+            <AiLabel id="ai-beeld-seo-hero" />
           </div>
         </motion.div>
 
@@ -325,12 +327,13 @@ export default function SEOContent() {
         >
           <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden border border-[var(--card-border)] shadow-xl">
             <Image
-              src="/images/services/seo-workflow.jpg"
+              src="/images/services/seo-workflow.jpg" aria-describedby="ai-beeld-seo-workflow"
               alt="Saloneigenaar bekijkt haar stijgende Google-posities op een tablet"
               fill
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 1024px"
             />
+            <AiLabel id="ai-beeld-seo-workflow" />
           </div>
           <p className="text-center text-sm text-foreground-accent mt-3 max-w-2xl mx-auto">
             Maandelijks zie je hoe je organisch verkeer groeit en op welke termen je hoger komt.
@@ -501,12 +504,13 @@ export default function SEOContent() {
               className="relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-[var(--card-border)] shadow-xl"
             >
               <Image
-                src="/images/services/seo-section.jpg"
+                src="/images/services/seo-section.jpg" aria-describedby="ai-beeld-seo-section"
                 alt="Google Maps-vermelding van een salon op een smartphone"
                 fill
                 className="object-cover"
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
+              <AiLabel id="ai-beeld-seo-section" />
             </motion.div>
             <motion.div
               initial={{ opacity: 0, x: 30 }}

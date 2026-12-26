@@ -18,6 +18,7 @@ import {
   BsTelephoneX,
 } from "react-icons/bs";
 import { siteDetails } from "@/data/siteDetails";
+import AiLabel from '@/components/AiLabel';
 
 const niche = siteDetails.niche?.toLowerCase() || "bedrijven";
 const nicheSingular = niche.endsWith("s") ? niche.slice(0, -1) : niche;
@@ -165,13 +166,14 @@ export default function VoiceAIContent() {
         >
           <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden border border-[var(--card-border)] shadow-2xl">
             <Image
-              src="/images/services/voice-ai-hero.jpg"
+              src="/images/services/voice-ai-hero.jpg" aria-describedby="ai-beeld-voice-ai-hero"
               alt="De Voice AI telefonist neemt op terwijl de salon gewoon doorwerkt"
               fill
               priority
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 1024px"
             />
+            <AiLabel id="ai-beeld-voice-ai-hero" />
           </div>
         </motion.div>
 
@@ -269,12 +271,13 @@ export default function VoiceAIContent() {
         >
           <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden border border-[var(--card-border)] shadow-xl">
             <Image
-              src="/images/services/voice-ai-workflow.jpg"
+              src="/images/services/voice-ai-workflow.jpg" aria-describedby="ai-beeld-voice-ai-workflow"
               alt="De behandeling gaat door terwijl de Voice AI telefonist het gesprek afhandelt"
               fill
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 1024px"
             />
+            <AiLabel id="ai-beeld-voice-ai-workflow" />
           </div>
           <p className="text-center text-sm text-foreground-accent mt-3 max-w-2xl mx-auto">
             Terwijl jij geconcentreerd met een klant bezig bent, neemt de AI elke oproep professioneel op.
@@ -322,12 +325,13 @@ export default function VoiceAIContent() {
             className="relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-[var(--card-border)] shadow-xl order-2 md:order-1"
           >
             <Image
-              src="/images/services/voice-ai-section.jpg"
+              src="/images/services/voice-ai-section.jpg" aria-describedby="ai-beeld-voice-ai-section"
               alt="Gespreksamenvatting van de Voice AI telefonist op de balie van een salon"
               fill
               className="object-cover"
               sizes="(max-width: 768px) 100vw, 50vw"
             />
+            <AiLabel id="ai-beeld-voice-ai-section" />
           </motion.div>
           <motion.div className="order-1 md:order-2">
           <h2 className="text-2xl md:text-3xl font-bold mb-6">
