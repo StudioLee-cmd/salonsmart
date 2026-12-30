@@ -55,6 +55,10 @@
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "a75bfc1ce460f875c119ca01802a3d0b46af1597da6980a1e9065a846a638a0a"
  },
+ "chatbot-behandelprijzen-salon-tonen": {
+  "lastmod": "2026-12-30T08:01:57+00:00",
+  "sha256": "2ec9d57d7416a7fe2b24427a8195d687ecc825964d9ea84881a6d0e869776ac8"
+ },
  "chatbot-of-faq-pagina-beauty-salon": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "2c371d9724e993e99ff9673488376a3e004a0f33ae65369a8ac70c16ac60897a"
@@ -328,7 +332,7 @@
   "sha256": "3dd0b4bf8af7e6b31a7995e2a0401c9976b347ee0652ae4620783a4b485a1ae1"
  },
  "salon-pos-software-kassasysteem-eisen": {
-  "lastmod": "2026-12-28T03:44:28+00:00",
+  "lastmod": "2026-12-28T04:44:32+01:00",
   "sha256": "e8a398ad5928020f06767014a050401d2a07525a4491f36b2ef80824efebc11d"
  },
  "salon-upsells-6-manieren-hogere-besteding": {
@@ -426,6 +430,10 @@
  "upselling-salon-meer-verdienen-per-klant": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "f774ec4ecb14617d8a3563aea6b59fe99d7ed12f339573acfcc2210c99ba66d7"
+ },
+ "voice-ai-agenda-koppelen-salon": {
+  "lastmod": "2026-12-30T08:01:57+00:00",
+  "sha256": "c53e1736a78a8c5437e6b3414b23923ea470ee50664feef9a0b2f8213b1eda56"
  },
  "voice-ai-vs-antwoorddienst-salons-roi": {
   "lastmod": "2026-11-20T15:53:04+01:00",

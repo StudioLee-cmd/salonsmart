@@ -1,0 +1,18 @@
+{
+  "chatbot-behandelprijzen-salon-tonen": {
+    "cover": "last",
+    "position": "wide",
+    "quote": "wide",
+    "related": "after",
+    "summary": "first",
+    "table": "wide"
+  },
+  "voice-ai-agenda-koppelen-salon": {
+    "cover": "left",
+    "position": "left",
+    "quote": "wide",
+    "related": "after",
+    "summary": "first",
+    "table": "wide"
+  }
+}
