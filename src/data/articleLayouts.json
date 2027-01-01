@@ -7,6 +7,14 @@
     "summary": "first",
     "table": "wide"
   },
+  "social-media-voor-salons": {
+    "cover": "right",
+    "position": "left",
+    "quote": "wide",
+    "related": "after",
+    "summary": "first",
+    "table": "wide"
+  },
   "voice-ai-agenda-koppelen-salon": {
     "cover": "left",
     "position": "left",
